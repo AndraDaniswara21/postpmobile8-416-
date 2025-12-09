@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "133287233904",
+    "firebase_url": "https://andraprak-60651-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "andraprak-60651",
+    "storage_bucket": "andraprak-60651.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133287233904:android:97754a8eec28e3c053a7b5",
+        "android_client_info": {
+          "package_name": "com.alex.andra416comeback"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwsQHFMAWkp8FiPa8pFdrS3JnG30JDIfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133287233904:android:eb18888e9a3d88b553a7b5",
+        "android_client_info": {
+          "package_name": "com.example.andrapost8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwsQHFMAWkp8FiPa8pFdrS3JnG30JDIfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

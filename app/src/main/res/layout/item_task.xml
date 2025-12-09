@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <CheckBox
+            android:id="@+id/checkDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"/>
+
+        <TextView
+            android:id="@+id/textTitleTask"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/checkDone"
+            android:layout_marginStart="8dp"
+            android:text="Judul Tugas"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/textDescriptionTask"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textTitleTask"
+            android:layout_toEndOf="@id/checkDone"
+            android:layout_marginStart="8dp"
+            android:text="Deskripsi (Optional)"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/textDeadlineTask"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textDescriptionTask"
+            android:layout_toEndOf="@id/checkDone"
+            android:layout_marginStart="8dp"
+            android:text="8/12/2025"
+            android:textSize="12sp"/>
+
+        <ImageView
+            android:id="@+id/buttonDelete"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            app:srcCompat="@drawable/baseline_delete_24" />
+
+    </RelativeLayout>
+
+</com.google.android.material.card.MaterialCardView>
